@@ -1,0 +1,1 @@
+# Strona-jsc-tp.pl
